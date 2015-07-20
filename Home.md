@@ -10,5 +10,5 @@ We have designed LLVM passes that (i) recognizes problematic functions, (ii) clo
 
 # The rest of this page #
 
-  * [Gallery of Examples](Examples): this page illustrates how our implementation of Wu's [static branch predictor](http://dl.acm.org/citation.cfm?id=192725) works. It contains examples of C programs, their CFGs, and the frequency graphs that we produce for them.
+  * [Gallery of Examples](Gallery of examples): this page illustrates how our implementation of Wu's [static branch predictor](http://dl.acm.org/citation.cfm?id=192725) works. It contains examples of C programs, their CFGs, and the frequency graphs that we produce for them.
   * [How to Compile](How to compile): explains how to build these transformation passes.
