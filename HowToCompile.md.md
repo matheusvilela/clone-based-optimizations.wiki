@@ -7,7 +7,7 @@ First, you should checkout our code. Considering your LLVM source code is on fol
 ```xml
 
 $ cd $LLVM_ROOT/lib/Transforms/
-$ svn checkout http://clone-based-opts.googlecode.com/svn/trunk/ clone-based-opts
+$ git clone https://github.com/matheusvilela/clone-based-opts.git
 
 ```
 
