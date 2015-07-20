@@ -1,5 +1,3 @@
-# Example's Gallery #
-
 In this page we show some examples of programs, and the results that Wu's static profiler produces for them. We use the following keys in the table:
 
   * **C-Src**: the C program that we have analyzed. This is an actual program, i.e., the very input to the static profiler.
