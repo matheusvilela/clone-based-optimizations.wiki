@@ -7,7 +7,9 @@ First, you should checkout our code. Considering your LLVM source code is on fol
 ```xml
 
 $ cd $LLVM_ROOT/lib/Transforms/
-$ svn checkout http://clone-based-opts.googlecode.com/svn/trunk/ clone-based-opts```
+$ svn checkout http://clone-based-opts.googlecode.com/svn/trunk/ clone-based-opts
+
+```
 
 After that, each of our optimization can be compiled as individual passes. The following folders in our project are llvm passes:
 
